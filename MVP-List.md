@@ -1,9 +1,11 @@
 Nozama is a clone of Amazon.com - an online e-commerce platform where users can create and account, search for products, and purchase them by placing them in a cart and checking out.
-# Hosting on Heroku (0.5 days)
-# Splash/User Authentication (2 days)
-> * Create a pixel perfect splash page, similar to Amazon.com
+# User Authentication (1 days)
 > * Incorporate standard ruby/rails user auth functionality into the app
 > * Sign in/Sign Up page which includes the option to log in as a demo user
+# Splash (0.5 days)
+> * Create a pixel perfect splash page, similar to Amazon.com
+# Search Bar (1.5 days)
+> * AJAX(??) GET request to retrieve a list of products or a single product form the backend
 # Products View (1 day)
 > * Create a Products view page which displays multiple products
 > * Add functionality to support filtering a list of products based on search criteria or filters
@@ -11,11 +13,10 @@ Nozama is a clone of Amazon.com - an online e-commerce platform where users can 
 # Product View (1 days)
 > * Detailed product view page which shows information pertaining to a specific product
 > * Displays buttons for adding a product to the users cart
-# Search Bar (2 days)
-> * AJAX(??) GET request to retrieve a list of products or a single product form the backend
 # Shopping Cart (2 days)
 > * Shows a list of products the users has added to their cart
 > * Displays a button to allow the user to check out/complete their purchase
 # CSS (1 days)
 > * Make everything look good using CSS
-# Production README (0.5 days)
+# Hosting on Heroku (0.25 days)
+# Production README (0.25 days)
