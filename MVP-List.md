@@ -16,7 +16,7 @@ Nozama is a clone of Amazon.com - an online e-commerce platform where users can 
 # Shopping Cart (2 days)
 > * Shows a list of products the users has added to their cart
 > * Displays a button to allow the user to check out/complete their purchase
-# CSS (1 days)
+# CSS (1.5 days)
 > * Make everything look good using CSS
 # Hosting on Heroku (0.25 days)
 # Production README (0.25 days)
