@@ -4,6 +4,7 @@ Nozama is a clone of Amazon.com - an online e-commerce platform where users can 
 > * Sign in/Sign Up page which includes the option to log in as a demo user
 # 2. Search (2 days)
 > * AJAX(??) GET request to retrieve a list of products or a single product form the backend
+> * Results of the GET request will be based on the users search input
 # 3. Product Listings (2 day)
 > * Create a Products view page which displays multiple products
 > * Add functionality to support filtering a list of products based on search criteria or filters
