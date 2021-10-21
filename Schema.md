@@ -18,32 +18,32 @@ Schema Goes Here
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null, indexed     |
-| description | text      | not null, limit: 255  |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null, indexed     |
+| `description` | text      | not null, limit: 255  |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 # `reviews`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| reviewer_id | integer   | not null, indexed, foreign key |
-| product_id  | integer   | not null, indexed, foreign key |
-| headline    | string    | not null                       |
-| body        | text      |                                |
-| rating      | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `reviewer_id` | integer   | not null, indexed, foreign key |
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `headline`    | string    | not null                       |
+| `body`        | text      |                                |
+| `rating`      | integer   | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 # `cart_items`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| product_id  | integer   | not null, indexed, foreign key |
-| user_id     | integer   | not null, indexed, foreign key |
-| quantity    | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `quantity`    | integer   | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
