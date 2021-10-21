@@ -4,17 +4,17 @@ Schema Goes Here
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`             | integer   | not null, primary key     |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 * index on email, unique: true
 * index on session_token, unique: true
 
-# products
+# `products`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -24,7 +24,7 @@ Schema Goes Here
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-# reviews
+# `reviews`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -37,7 +37,7 @@ Schema Goes Here
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-# cart_items
+# `cart_items`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
