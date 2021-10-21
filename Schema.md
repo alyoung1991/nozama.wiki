@@ -23,7 +23,10 @@ Schema Goes Here
 | `description` | text      | not null, limit: 255  |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+
+* index on `name`
 * Products have many `reviews`
+* limit `description` to 255 characters
 
 # `reviews`
 
@@ -37,6 +40,8 @@ Schema Goes Here
 | `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+* index on `user_id`
+* index on `product_id`
 * Reviews belong to a `user`
 * Reviews belong to a `product`
 * `user_id` references `users` table
@@ -52,5 +57,8 @@ Schema Goes Here
 | `quantity`    | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* index on `product_id`
+* index on `user_id`
 * `product_id` references `products` table
 * `user_id` references `users` table
