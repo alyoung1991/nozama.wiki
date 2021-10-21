@@ -1,5 +1,7 @@
 Welcome to the Nozama wiki!
 
+[Live Link] Placeholder
+
 # Nozama Proposal
 
 + [MVP List](https://github.com/alyoung1991/nozama/wiki/MVP-List)
