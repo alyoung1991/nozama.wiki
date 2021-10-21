@@ -2,8 +2,8 @@ Schema Goes Here
 
 # users
 
-|   column name   | data type | details                   |
-|:---------------:|-----------|---------------------------|
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
