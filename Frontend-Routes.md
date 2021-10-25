@@ -1,6 +1,6 @@
 * `/`
-  * Splash
+  * `Splash`
 * `/login`
-  * Session Form
+  * `Session Form`
 * `/signup`
-  * Session Form
+  * `Session Form`
