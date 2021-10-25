@@ -1,1 +1,6 @@
-Frontend Routes go here
+* /
+> * Splash
+* /login
+> * Session Form
+* /signup
+> * Session Form
