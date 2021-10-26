@@ -17,6 +17,7 @@
 * `GET` `/api/departments/search` - returns products based on department
 
 ## `reviews`
+* `GET` `/api/reviews` - returns list of reviews for an item
 * `POST` `/api/reviews/:id` - creates new review
 * `PATCH` `/api/reviews/:id` - edits review
 * `DELETE` `/api/reviews/:id` - deletes (current logged in user's) review
