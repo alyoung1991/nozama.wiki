@@ -11,6 +11,11 @@
 * `GET` `/api/products/:id`
 * `GET` `/api/products/search`
 
+# `departments`
+* `GET` `/api/departments`
+* `GET` `/api/departments/:id`
+* `GET` `/api/departments/search`
+
 # `reviews`
 * `POST` `/api/reviews/:id`
 * `PATCH` `/api/reviews/:id`
