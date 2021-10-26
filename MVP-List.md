@@ -23,4 +23,4 @@ Nozama is a clone of Amazon.com - an online e-commerce platform where users can 
 
 # Bonus
 > * Search bar suggestions
->  
+> * Product suggestion
