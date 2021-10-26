@@ -1,6 +1,26 @@
+Components Always Rendered (Header):
+* `<Root />`
+  * `<App />`
+    * `<Nav />`
+      * `<NavLinks />`
+      * `<SearchBar />`
+      * `<Cart />`
+
 * `/`
   * `Splash`
 * `/login`
-  * `Session Form`
+  * `SessionForm`
 * `/signup`
-  * `Session Form`
+  * `SessionForm`
+* `/products`
+  * `ProductsIndex`
+* `/products/:id`
+  * `ProductShow`
+* `/reviews/new`
+  * `ReviewForm`
+* `/reviews/:id`
+  * `ReviewShow`
+* `/reviews/:id/edit`
+  * `ReviewEditForm`
+* `/cart`
+  * `CartIndex`
