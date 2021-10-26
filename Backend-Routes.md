@@ -23,5 +23,5 @@
 
 # `cart_items`
 * `GET` `/api/cart_itmes` - (logged in user's) cart items index
-* `POST` `/api/cart_itmes/:id` add/edit quantity of (logged in user's) cart item
-* `DELETE` `/api/cart_itmes/:id` remove (logged in user's) cart item
+* `POST` `/api/cart_itmes/:id` - add/edit quantity of (logged in user's) cart item
+* `DELETE` `/api/cart_itmes/:id` - remove (logged in user's) cart item
