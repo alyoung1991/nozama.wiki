@@ -1,4 +1,4 @@
-Components Always Rendered (Header):
+## Components Always Rendered (Header):
 * `<Root />`
   * `<App />`
     * `<Nav />`
@@ -6,6 +6,7 @@ Components Always Rendered (Header):
       * `<SearchBar />`
       * `<Cart />`
 
+## Frontend Routes
 * `/`
   * `Splash`
 * `/login`
