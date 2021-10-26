@@ -22,4 +22,5 @@ Nozama is a clone of Amazon.com - an online e-commerce platform where users can 
 # 7. Production README (0.5 days)
 
 # Bonus
-> * 
+> * Search bar suggestions
+>  
