@@ -1,10 +1,8 @@
 Nozama is a clone of Amazon.com - an online e-commerce platform where users can create and account, search for products, and purchase them by placing them in a cart and checking out.
-# 1. User Authentication (2 days)
+# 1. Hosting on Heroku (0.5 days)
+# 2. User Authentication (2 days)
 > * Implement standard user auth functionality
 > * Sign in/Sign Up page which includes the option to log in as a demo user
-# 2. Search (2 days)
-> * AJAX(??) GET request to retrieve a list of products or a single product form the backend
-> * Results of the GET request will be based on the users search input
 # 3. Product Listings (2 day)
 > * Create a Products view page which displays multiple products
 > * Add functionality to support filtering a list of products based on search criteria or filters
@@ -15,8 +13,10 @@ Nozama is a clone of Amazon.com - an online e-commerce platform where users can 
 > * Implement functionality to allow a user to leave a review on a product
 > * A review will include a rating (stars), a headline, and a body
 > * CRUD (Create, Read, Update, Destroy) functionality for a users reviews
-# 5. Shopping Cart (2 days)
+# 5. Search (2 days)
+> * AJAX(??) GET request to retrieve a list of products or a single product form the backend
+> * Results of the GET request will be based on the users search input
+# 6. Shopping Cart (2 days)
 > * Shows a list of products the users has added to their cart
 > * Displays a button to allow the user to check out/complete their purchase
-# 6. Hosting on Heroku (0.5 days)
 # 7. Production README (0.5 days)
