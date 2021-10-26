@@ -6,15 +6,13 @@
       * `<SearchBar />`
       * `<Cart />`
 
-## If not logged in
+## Frontend Routes
+* `/`
+  * `Splash`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-
-## Frontend Routes
-* `/`
-  * `Splash`
 * `/products`
   * `ProductsIndex`
 * `/products/:id`
