@@ -1,4 +1,4 @@
-#`users`
+# `users`
 * `GET` `/api/users/:id` 
 * `POST` `/api/users`
 
