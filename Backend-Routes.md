@@ -1,6 +1,6 @@
 # `users`
-* `GET` `/api/users/:id` - user profile
-* `POST` `/api/users` - create user account
+* `GET` `/api/users/:id` - get user account information
+* `POST` `/api/users` - create new user account
 
 # `session`
 * `POST` `/api/session` - login
