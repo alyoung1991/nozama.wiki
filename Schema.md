@@ -21,6 +21,7 @@ Schema Goes Here
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `description` | text      | not null, limit: 255  |
+| `price`       | float     | not null,             |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
