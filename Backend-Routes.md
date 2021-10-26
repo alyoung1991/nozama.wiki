@@ -1,27 +1,27 @@
 # `users`
-* `GET` `/api/users/:id` 
-* `POST` `/api/users`
+* `GET` `/api/users/:id` - user profile
+* `POST` `/api/users` - create user account
 
 # `session`
-* `POST` `/api/session`
-* `DELETE` `/api/session`
+* `POST` `/api/session` - login
+* `DELETE` `/api/session` - logout
 
 # `products`
-* `GET` `/api/products`
-* `GET` `/api/products/:id`
-* `GET` `/api/products/search`
+* `GET` `/api/products` - products index
+* `GET` `/api/products/:id` - product show
+* `GET` `/api/products/search` - show products based on search criteria
 
 # `departments`
-* `GET` `/api/departments`
-* `GET` `/api/departments/:id`
-* `GET` `/api/departments/search`
+* `GET` `/api/departments` - departments index
+* `GET` `/api/departments/:id` - department show
+* `GET` `/api/departments/search` - show products based on department
 
 # `reviews`
-* `POST` `/api/reviews/:id`
-* `PATCH` `/api/reviews/:id`
-* `DELETE` `/api/reviews/:id`
+* `POST` `/api/reviews/:id` - create review
+* `PATCH` `/api/reviews/:id` - edit review
+* `DELETE` `/api/reviews/:id` - delete (current logged in user's) review
 
 # `cart_items`
-* `GET` `/api/cart_itmes`
-* `POST` `/api/cart_itmes/:id`
-* `DELETE` `/api/cart_itmes/:id`
+* `GET` `/api/cart_itmes` - (logged in user's) cart items index
+* `POST` `/api/cart_itmes/:id` add/edit quantity of (logged in user's) cart item
+* `DELETE` `/api/cart_itmes/:id` remove (logged in user's) cart item
