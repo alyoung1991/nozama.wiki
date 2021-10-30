@@ -4,15 +4,18 @@
     users: {
       1: {
         id: 1,
-        email: 'albertoyoungdev@gmail.com'
+        email: 'albertoyoungdev@gmail.com',
+        name: 'Alberto Young'
       }
       2: {
         id: 2,
-        email: 'johndoe@gmail.com'
+        email: 'johndoe@gmail.com',
+        name: 'John Doe'
       },
       3: {
         id: 3,
-        email: 'jamesbond007@gmail.com'
+        email: 'jamesbond007@gmail.com',
+        name: 'James Bond'
       }
     },
     products: {
@@ -76,7 +79,7 @@
     reviewSubmit: ["Invalid review"],
   },
   session: { 
-    currentUserId: 1 
+    id: 1 
   }
 }
 ```
