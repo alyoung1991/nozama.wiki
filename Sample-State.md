@@ -22,17 +22,20 @@
       1: {
         id: 1,
         name: 'xbox one',
-        description: '256gb series s model'
+        description: '256gb series s model',
+        price: 259.99
       }
       2: {
         id: 2,
         title: 'hydro flask',
-        description: '16 oz skinny bottle'
+        description: '16 oz skinny bottle',
+        price: 29.99
       }
       3: {
         id: 3,
         title: 'blue bell adult dog food',
-        description: '40lb bag'
+        description: '40lb bag',
+        price: 59.99
       }
     },
     reviews: {
