@@ -1,6 +1,7 @@
-## `HTML`
+# `HTML`
 * `GET` `/` StaticPagesController#root
 
+# API Endpoints
 ## `users`
 * `GET` `/api/users/:id` - returns user's information
 * `POST` `/api/users` - creates new user account
