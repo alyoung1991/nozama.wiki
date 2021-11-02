@@ -43,7 +43,7 @@
         headline: 'best water bottle on the market',
         body: 'Keeps my water cold for days',
         rating: 5,
-        dateCreated: October 1, 2021
+        createdAt: October 1, 2021
       },
       2: {
         id: 2,
@@ -52,7 +52,7 @@
         headline: 'Made my dog sick',
         body: 'Will never buy this product again',
         rating: 1,
-        dateCreated: October 21, 2021
+        createdAt: October 21, 2021
       }
     },
     cartItems: { 
