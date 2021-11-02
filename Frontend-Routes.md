@@ -8,7 +8,7 @@
 
 ## Frontend Routes
 * `/`
-  * `Splash`
+  * `Splash` `(FeaturedProductsIndex)`
 * `/login`
   * `SessionForm`
 * `/signup`
