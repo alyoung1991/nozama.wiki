@@ -74,7 +74,10 @@
     }
   },
   ui: {
-    loading: true/false
+    filters: {
+      query: 'dog',
+      department: 'pet supplies'
+    }
   },
   errors: {
     login: ["Incorrect username/password combination"],
