@@ -1,6 +1,6 @@
 Welcome to the Nozama wiki!
 
-[Live Link] Placeholder
+[Live Link](https://nozama-fsp.herokuapp.com/)
 
 # Nozama Proposal
 
