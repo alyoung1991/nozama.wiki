@@ -1,6 +1,6 @@
 Welcome to the Nozama wiki!
 
-[Live Link](https://nozama-fsp.herokuapp.com/)
+[Live Link]Coming Soon!
 
 # Nozama Proposal
 
